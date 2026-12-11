@@ -1,0 +1,9 @@
+experiment:
+  name: KmeansVSEmeans            # nome da execução; vira o nome da pasta e aparece nos logs
+  seed: 42                      # fixa a aleatoriedade para você conseguir repetir o resultado
+  output_dir: output/KmeansVSEmeans # onde salvar checkpoints, amostras e uma cópia deste arquivo
+
+data:
+  name: digits                  # qual dataset usar; atualmente suportados: digits, fashion-mnist e synthetic
+  shuffle: true                 # se os dados devem ser embaralhados a cada época
+  batch_size: 128               # tamanho do batch de dados
